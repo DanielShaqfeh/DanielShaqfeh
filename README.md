@@ -29,8 +29,7 @@ Computer Science Graduate • Full-Stack Developer • Competitive Programmer
 ## Portfolio
 
 🌐 **Website:**  
-https://portfolio-f2ox.onrender.com
-
+https://daniel-shaqfeh-portfolio.onrender.com
 ---
 
 ## Connect
